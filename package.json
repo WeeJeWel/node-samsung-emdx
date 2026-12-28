@@ -1,6 +1,6 @@
 {
   "name": "@weejewel/samsung-emdx",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Show an image on a Samsung EMDX E-Paper Display from the command line.",
   "private": false,
   "type": "module",
@@ -8,7 +8,7 @@
     "samsung-emdx": "bin/index.mjs"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
@@ -17,11 +17,13 @@
   "author": "Emile Nijssen",
   "license": "ISC",
   "dependencies": {
-    "@loxjs/node-local-ip": "^2.0.3",
     "@weejewel/samsung-mdc": "^1.0.0",
     "express": "^5.1.0",
     "get-port": "^7.1.0",
     "uuid": "^11.1.0",
     "yargs": "^17.7.2"
-  }
+  },
+  "files": [
+    "bin/index.mjs"
+  ]
 }
